@@ -1,5 +1,13 @@
+
 {
   "name": "taskflow-api",
   "main": "src/index.js",
-  "compatibility_date": "2026-10-16"
+  "compatibility_date": "2026-10-16",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "taskflow-db",
+      "database_id": "40e5d5ee-dc6e-412b-abb0-21708655ae60"
+    }
+  ]
 }
